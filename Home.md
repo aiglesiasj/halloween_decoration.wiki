@@ -4,7 +4,7 @@ Welcome to the halloween_decoration wiki!
 
 * [Components used](https://github.com/aiglesiasj/halloween_decoration/wiki/Components-used)
 * Flow diagram
-* Schematic of electrical connections
+* [Shematic of electrical connections](https://github.com/aiglesiasj/halloween_decoration/wiki/Schematic-of-the-electrical-connections)
 * Prototype
 * Reflection
 
