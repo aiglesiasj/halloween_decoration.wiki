@@ -1,2 +1,4 @@
-![PHOTO](_schematic of electrical connections.png)
+PHOTO
+
+
 Home
