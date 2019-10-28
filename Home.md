@@ -6,7 +6,7 @@ Welcome to the halloween_decoration wiki!
 * [Flow diagram](https://github.com/aiglesiasj/halloween_decoration/wiki/Flow-diagram)
 * [Shematic of electrical connections](https://github.com/aiglesiasj/halloween_decoration/wiki/Schematic-of-the-electrical-connections)
 * [Prototype](https://github.com/aiglesiasj/halloween_decoration/wiki/Prototype)
-* Reflection
+* [Reflection](https://github.com/aiglesiasj/halloween_decoration/wiki/Reflection)
 
 
 This project will be used as Halloween decoration.
