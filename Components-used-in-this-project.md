@@ -6,4 +6,4 @@
 * HC-SR04 Sensor 
 * Photo-resistor
 
-[Back](https://github.com/aiglesiasj/halloween_decoration.wiki.git)
+[Home](https://github.com/aiglesiasj/halloween_decoration/wiki)
