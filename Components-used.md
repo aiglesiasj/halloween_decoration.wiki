@@ -1,4 +1,4 @@
-* Breadboard
+* Protoboard
 * Arduino uno
 * 5 leds
 * 5 200Ω resistors
