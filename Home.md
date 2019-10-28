@@ -2,7 +2,7 @@ Welcome to the halloween_decoration wiki!
 
 **INDEX**
 
-* Materials used
+* [Components used](https://github.com/aiglesiasj/halloween_decoration/wiki/Components-used)
 * Flow diagram
 * Schematic of electrical connections
 * Prototype
