@@ -1,3 +1,5 @@
-Reflection Victor
+Along this project we have learned how to program in Arduino and control the illumination of several LEDs using distance sensors, photo-resistors, resistors and an Arduino with its respective protoboard, via serial communication. For the implementation of this knowledge we have recreated a Halloween pumpkin made with paperboard and foam, which lights up inside every time that something comes near or crosses in front of its face, causing impact and surprise as it should do any Halloween ornamentation.
+
+Even though it seems a simple reaction, it has work behind even before being started the code. To achieve the goal of taking our idea to reality we have overcome several phases, first of all the decoding of the actions we want, the creation of a flow diagram to clarify the orders we will need to give to the Arduino, obviously the construction of the code step by step with its with its attempts and failures and due corrections, and finally the adaptation of the hardware to the prototype to make it functional. In conclusion it has been an interesting progressive project, in which we have been able to join all our knowledge until now and experiment with it.
 
 [Home](https://github.com/aiglesiasj/halloween_decoration/wiki)
